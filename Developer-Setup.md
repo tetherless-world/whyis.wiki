@@ -3,7 +3,7 @@ Before you get started, please make sure you have a functional git, python with 
 To install git, pip, and virtualenv on apt-based systems (Debian, Ubuntu, Mint, etc.), do the following:
 
 ```bash
-> sudo apt-get install git python-pip python-virtualenv python-setuptools openssl python-dev
+> sudo apt-get install git python-pip python-virtualenv python-setuptools libssl-dev python-dev
 ```
 
 Once these have been installed, fork this repository and clone it to your computer. Then, to install the RDF database and setup the needed packages, simply run:

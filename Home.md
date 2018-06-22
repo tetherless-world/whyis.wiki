@@ -1,1 +1,3 @@
-Welcome to the graphene wiki!
+Welcome to the whyis wiki!
+
+See http://tetherless-world.github.io/whyis/ for more documentation.
